@@ -4,7 +4,7 @@
 I am very much interested in data science as subject because it is a vast field and it pretty much every solution for complicated problems. 
 ## CO452 Lesson: Tuesday 10:30 Mr Nicholas Day
 ## Course work assessment part A 
-1. [App01: LabClass]()
+1. [App01: LabClass](https://github.com/yaminhassan/bluej_part_a/tree/master/app01-lab-classes)
 2. [App02: Ticket Machine]()
 3. [App03: Student Grades]()
 4. [App04: Stock Management]()
