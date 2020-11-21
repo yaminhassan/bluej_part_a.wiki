@@ -12,5 +12,24 @@ I am very much interested in data science as subject because it is a vast field 
 ## Course work assessment part B
 
 1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
+| 08 | Remove Product | id = 113| Product removed |  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
+| 10 | Print All Products | Print Chosen | 4 products listed |  | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 2. [App06: Sales Items]()
 3. [App07: Zule Game]()
