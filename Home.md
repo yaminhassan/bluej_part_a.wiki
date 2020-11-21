@@ -14,13 +14,13 @@ I am very much interested in data science as a subject because it is a vast fiel
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
+| 01 | Add Product | id = 555,<br/> Name = "Motorola Mobile razor" | Product added |  | Product sucessfuly added |
+| 02 | Add Product | id = 501,<br/> Name = "Samsung Galaxy S20 FE" | Product added |  | Product sucessfuly added|
+| 03 | Add Product | id = 502,<br/> Name = "Apple iPhone 12" | Product added |  | Product sucessfuly added|
+| 04 | Add Product | id = 503,<br/> Name = "Apple iPhone 9" | Product added |  | Product sucessfuly added|
+| 05 | Add Product | id = 504,<br/> Name = "Motorola G9 Plus" | Product added |  | Product sucessfuly added|
+| 06 | Add Product<br/>(duplicate ID) | id = 555,<br/> name = "Motorola Mobile razor 10" | Error Message |  | error message and product did't added |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | Error message" Product can't be blank" |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
