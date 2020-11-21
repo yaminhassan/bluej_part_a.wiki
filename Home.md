@@ -11,6 +11,7 @@ I am very much interested in data science as a subject because it is a vast fiel
 
 ## Course work assessment part B
 1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
