@@ -11,6 +11,6 @@ I am very much interested in data science as subject because it is a vast field 
 
 ## Course work assessment part B
 
-1. [App05: Stock App]()
+1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
 2. [App06: Sales Items]()
 3. [App07: Zule Game]()
