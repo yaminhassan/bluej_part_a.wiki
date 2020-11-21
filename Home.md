@@ -10,6 +10,7 @@ I am very much interested in data science as a subject because it is a vast fiel
 4. [App04: Stock Management](https://github.com/yaminhassan/bluej_part_a/tree/master/app04-products)
 
 ## Course work assessment part B
+1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
@@ -30,6 +31,5 @@ I am very much interested in data science as a subject because it is a vast fiel
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
-1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
 2. [App06: Sales Items]()
 3. [App07: Zule Game]()
