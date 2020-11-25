@@ -4,4 +4,4 @@
 This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the Stock Manager which contained a list of products that were being stocked and sold.
 
 This application uses the **StockManager** and **Product** classes from App04 and adds a user interface class **StockApp** and a **Program** class which can be used to run the application without having to create any objects first.
-![Class Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/App5_UML_1.uml)
+![Class Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Class_Diagram.jpg)
