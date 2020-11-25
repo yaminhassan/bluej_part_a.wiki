@@ -11,6 +11,8 @@ I am very much interested in data science as a subject because it is a vast fiel
 
 ## Course work assessment part B
 1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
+![UML: Use Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/App5_UML_1.uml)
+* *
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
@@ -31,6 +33,6 @@ I am very much interested in data science as a subject because it is a vast fiel
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+
 2. [App06: Sales Items]()
 3. [App07: Zule Game]()
