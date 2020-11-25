@@ -12,7 +12,7 @@ I am very much interested in data science as a subject because it is a vast fiel
 ## Course work assessment part B
 1. [App05: Stock App](https://github.com/yaminhassan/bluej_part_a/tree/master/app05-stock)
 *hi*
-![UML: Use Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/App5_UML_1.uml)
+![UML: Use Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/App5_UML_1.jpg)
 *hi*
 
 
