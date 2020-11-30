@@ -29,3 +29,9 @@ This application uses the **StockManager** and **Product** classes from App04 an
 | 17 | Low Stock | amount = 3 | 13 Products Listed | Successful | 13 Products printed on terminal|
 ### UML Class Diagram
 ![UML: Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Application_5.jpg)
+
+## Evaluation
+* Stock manager provides access to the Stock ArrayList
+* The products can be stored to the demo class.
+* The stock manager can create an array list of products.
+* The Stock app gives user interface interaction with the user.
