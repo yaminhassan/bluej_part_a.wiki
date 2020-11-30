@@ -17,23 +17,23 @@ I am very much interested in data science as a subject because it is a vast fiel
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 555,<br/> Name = "Motorola Mobile razor" | Product added |  | Product sucessfuly added |
-| 02 | Add Product | id = 501,<br/> Name = "Samsung Galaxy S20 FE" | Product added |  | Product sucessfuly added|
-| 03 | Add Product | id = 502,<br/> Name = "Apple iPhone 12" | Product added |  | Product sucessfuly added|
-| 04 | Add Product | id = 503,<br/> Name = "Apple iPhone 9" | Product added |  | Product sucessfuly added|
-| 05 | Add Product | id = 504,<br/> Name = "Motorola G9 Plus" | Product added |  | Product sucessfuly added|
-| 06 | Add Product<br/>(duplicate ID) | id = 555,<br/> name = "Motorola Mobile razor 10" | Error Message |  | error message and product did't added |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | Error message" Product can't be blank" |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = 555,<br/> Name = "Motorola Mobile razor" | Product added | Successful | Product sucessfuly added |
+| 02 | Add Product | id = 501,<br/> Name = "Samsung Galaxy S20 FE" | Product added | Successful | Product sucessfuly added|
+| 03 | Add Product | id = 502,<br/> Name = "Apple iPhone 12" | Product added | Successful | Product sucessfuly added|
+| 04 | Add Product | id = 503,<br/> Name = "Apple iPhone 9" | Product added |Successful  | Product sucessfuly added|
+| 05 | Add Product | id = 504,<br/> Name = "Motorola G9 Plus" | Product added |Successful  | Product sucessfuly added|
+| 06 | Add Product<br/>(duplicate ID) | id = 555,<br/> name = "Motorola Mobile razor 10" | Error Message | Successful | error message and product did't added |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Successful  | Error message" Product can't be blank" |
+| 08 | Remove Product | id = 555| Product removed | Successful | Product removed from stock|
+| 09 | Remove Product<br/>(invalid ID) | id = 999| Error Message |Successful  |Please eneter valid product id |
+| 10 | Print All Products | Print Chosen | 14 products listed |Successful  | all products printed|
+| 11 | Deliver Product | id = 502,<br/> amount = 10 | quantity = 10 |Successful  | Products added to stock |
+| 12 | Deliver Product<br/>(-ve amount) | id = 502,<br/>amount = -4 | Error Message | Successful |Please enetr positive value |
+| 13 | Sell Product | id = 502,<br/> amount = 2 | quantity = 8 | Successful  | product sold and drop to 8|   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 8 | Successful |Please do not order more than stock level thanks the required amount: 10 is more than stock: 8 |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -5 | Error Message |Successful  | Please enetr positive number |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |Successful  | |
+| 17 | Low Stock | amount = 3 | 13 Products Listed | Successful | 13 Products printed on terminal|
 
 2. [App06: Sales Items]()
 3. [App07: Zule Game]()
