@@ -28,4 +28,4 @@ This application uses the **StockManager** and **Product** classes from App04 an
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |Successful  | |
 | 17 | Low Stock | amount = 3 | 13 Products Listed | Successful | 13 Products printed on terminal|
 
-!(UML: Case Diagram)(https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Application_5.jpg)
+![UML: Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Application_5.jpg)
