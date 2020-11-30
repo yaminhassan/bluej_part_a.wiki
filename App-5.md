@@ -5,7 +5,7 @@ This is the first BlueJ application that will offer a user interface so that the
 
 This application uses the **StockManager** and **Product** classes from App04 and adds a user interface class **StockApp** and a **Program** class which can be used to run the application without having to create any objects first.
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/class_diagram_app5.jpg)
+![UML: Use Class Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/class_diagram_app5.jpg)
 ### Terminal Testing
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -28,4 +28,4 @@ This application uses the **StockManager** and **Product** classes from App04 an
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |Successful  | |
 | 17 | Low Stock | amount = 3 | 13 Products Listed | Successful | 13 Products printed on terminal|
 
-!(https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Application_5.jpg)
+!(UML: Case Diagram)(https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Application_5.jpg)
