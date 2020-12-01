@@ -25,7 +25,7 @@ This application uses the **StockManager** and **Product** classes from App04 an
 | 13 | Sell Product | id = 502,<br/> amount = 2 | quantity = 8 | Successful  | product sold and drop to 8|   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 8 | Successful |Please do not order more than stock level thanks the required amount: 10 is more than stock: 8 |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -5 | Error Message |Successful  | Please enetr positive number |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |Successful  | |
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |Successful  | Samsung tv printed on terminal |
 | 17 | Low Stock | amount = 3 | 13 Products Listed | Successful | 13 Products printed on terminal|
 ### UML Class Diagram
 ![UML: Case Diagram](https://github.com/yaminhassan/bluej_part_a/blob/master/app05-stock/Application_5.jpg)
