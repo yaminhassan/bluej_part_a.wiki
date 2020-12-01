@@ -30,7 +30,8 @@ This application uses the **StockManager** and **Product** classes from App04 an
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |Successful  | Samsung tv printed on terminal |
 | 17 | Low Stock | amount = 3 | 13 Products Listed | Successful | 13 Products printed on terminal|
 ## Evaluation
-* Stock manager provides access to the Stock ArrayList
+* Stock manager provides access to the Stock ArrayList.
 * The products can be stored to the demo class.
 * The stock manager can create an array list of products.
 * The Stock app gives user interface interaction with the user.
+* The programme can't quit within another method.
